@@ -97,10 +97,8 @@ repair, how the hand follows a path, timing).
   the tab closes.
 - **Letter paths are hand-made** for A–Z, a–z, 0–9 and space. Any other
   character (punctuation, accents) is drawn as a small box.
-- **Unused code is still in the repo:** `adaptiveLearning.ts`,
-  `browserVideoGenerator.ts`, `realVideoGenerator.ts`, `SlideRenderer.tsx`,
-  `WhiteboardRenderer.tsx` and the empty `openai_temp.ts` are not imported
-  anywhere, and the `remotion` packages in `package.json` are never used.
+- **Unused dependencies:** the `remotion` packages in `package.json` are
+  never imported (an earlier plan to render MP4s with Remotion was not built).
 
 `TODO(you):` what broke or surprised you while building this? (For example:
 why the JSON repair step was needed, or why the cloud video APIs gave way to
